@@ -1,0 +1,67 @@
+/* ====== Estilos gerais ====== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 40px;
+  color: #222;
+}
+
+/* ====== Container principal ====== */
+.container {
+  max-width: 420px;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 25px 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ====== Título ====== */
+h1 {
+  text-align: center;
+  font-size: 20px;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+/* ====== Lista de defeitos ====== */
+.item-defeito {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  background-color: #fff;
+  transition: box-shadow 0.2s ease;
+}
+
+.item-defeito:hover {
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ====== Botão Registrar ====== */
+button {
+  background-color: #0d6efd;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 6px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #0b5ed7;
+}
+
+/* ====== Mensagem abaixo ====== */
+.mensagem {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  margin-top: 20px;
+}
